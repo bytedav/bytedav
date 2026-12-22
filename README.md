@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, somos BYTEDAV 👋
 
-<!--
-**bytedav/bytedav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollamos soluciones web y módulos para Odoo.
 
-Here are some ideas to get you started:
+## 🚀 Qué hacemos
+- Módulos personalizados para Odoo 19
+- Sitios y tiendas online
+- Aplicaciones a medida
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)
+
+## 📫 Contacto
+🌐 [bytedav.com](https://bytedav.com)
